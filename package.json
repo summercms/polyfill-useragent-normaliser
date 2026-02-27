@@ -37,7 +37,7 @@
     "prettier": "^1.13.7",
     "proclaim": "^3.6.0",
     "supertest": "^4.0.2",
-    "semantic-release": "^15.13.18"
+    "semantic-release": "^25.0.3"
   },
   "repository": {
     "type": "git",
